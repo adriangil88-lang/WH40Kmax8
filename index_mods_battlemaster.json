@@ -232,5 +232,17 @@
 "bytes": 170218,
 "fmt": "webp",
 "tipo": "FaceURL"
+},
+"41007": {
+"url": "https://assets.battlemaster.online/tts/terrain-plates/bundles/v1/battlemaster-01-shortline-rugged.unity3d",
+"bytes": 181079,
+"fmt": "unity3d",
+"tipo": "AssetbundleURL"
+},
+"41015": {
+"url": "https://assets.battlemaster.online/tts/terrain-plates/bundles/v1/battlemaster-05-triangle-rugged.unity3d",
+"bytes": 198351,
+"fmt": "unity3d",
+"tipo": "AssetbundleURL"
 }
 }
