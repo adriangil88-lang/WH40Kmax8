@@ -15,3 +15,6 @@ Archivos de más de 95 MB: partidos en trozos `.partNN` de 90 MiB (se unen con `
 39 archivos en `x/`, índices desde 40000, listados en `index_mods_battlemaster.json`.
 
 (+2 de assets.battlemaster.online / chry.me, índices desde 41000, en el mismo índice.)
+
+## Mods candidatos de 40k (Astra Militarum, Combat Patrol, Eldar, Tyranids, Horde Mode, 10e Table...)
+168 de 168 archivos de este lote en `x/`, índices desde 50000, listados en `index_mods_candidatos.json`. Fallos de descarga: 0.
