@@ -10,3 +10,6 @@ Archivos de más de 95 MB: partidos en trozos `.partNN` de 90 MiB (se unen con `
 
 ## Mods de terreno (LCT, Crusade Map Imperial Factory / Hive city walls, Map Layouts)
 117 de 117 archivos de este lote en `x/`, índices desde 30000, listados en `index_mods_terreno.json`. Fallos de descarga: 0.
+
+## Mods de terreno: archivos de api.battlemaster.online
+39 archivos en `x/`, índices desde 40000, listados en `index_mods_battlemaster.json`.
